@@ -16,7 +16,7 @@ export function ProductCard({ product }) {
           </div>
 
           {/* If we had real images:
-           <Image
+          <Image
             src={product.image}
             alt={product.name}
             fill
